@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.5.0/PRITPDF-1.5.0.apk",
-  "sha256": "77cd135953df96c70533effed967b2c74a9af0f237ac606ee4f480442d6b8ef7",
-  "notes": "Folders, tags, favourites, search, multi-select, rename, text signature, QR scan, split thumbnails."
+  "versionCode": 10,
+  "versionName": "1.6.1",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.6.1/PRITPDF-1.6.1.apk",
+  "sha256": "964153f59d4be2351cb5c70e28d12c60e837fae2d0f51458816639ac6a99df0a",
+  "notes": "Edit pages (rotate, reorder, delete), compress to a target size, undo delete, home-screen shortcuts."
 }
