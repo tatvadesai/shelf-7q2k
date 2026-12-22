@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.2.0/PRITPDF-1.2.0.apk",
-  "sha256": "b1601f9f65fdf7651aa5331febc7dcd3c28cdacadf70dafd744d051beac1b05e",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.3.0/PRITPDF-1.3.0.apk",
+  "sha256": "a297235bc4bd4e80885561bf313cc9d3a471aea578160959ae697bace46f6aa9",
   "notes": "Settings, page sizes, in-app updates."
 }
