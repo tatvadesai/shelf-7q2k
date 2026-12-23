@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.11.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.11.0/PRITPDF-1.11.0.apk",
-  "sha256": "3999f7bc06bf73c24df9f40502b71fb403575d651da07733cb302a6feeb845db",
-  "notes": "New Home design, PDF viewer zoom, page tools (Fit Type, Page size, Orientation, margin, Resize, background colour, compress, Save/Share sheet), Add Page from Gallery, PDF To Text, Text To PDF, Add Link, Share as long image, new signature flow, download progress bar."
+  "versionCode": 20,
+  "versionName": "1.12.0",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.12.0/PRITPDF-1.12.0.apk",
+  "sha256": "f13cdc4862e1684005f4bcb68d04e94672c0a3e8f42886277143be4277e66712",
+  "notes": "Own camera scan flow with crop and filters, compact phone-first Home thumbnails, plus everything from 1.11.0 (new Home design, viewer zoom, page tools, PDF tools, signature flow, progress bar)."
 }
