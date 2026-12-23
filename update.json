@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.9.0/PRITPDF-1.9.0.apk",
-  "sha256": "26539380b20d1ae0b52a71586d85a0f06c3156c2ecd7a6003fa12f086d998dba",
-  "notes": "New tab layout with folders, tags and document cards. Document page screen with page menu, page order and page tools. Redesigned Split dialog. Rebuilt PDF viewer with bottom tools (Fit Type, Page size, Orientation, margin, Resize, background colour, inline compress, Save/Share sheet). New app icon. Fixes for page editing and file integrity."
+  "versionCode": 15,
+  "versionName": "1.10.1",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.10.1/PRITPDF-1.10.1.apk",
+  "sha256": "8abc7c9893a5960a7b117533f1381fd1f98009c02e7b8ee0c75fa3246425f3ef",
+  "notes": "Download progress bar during in-app updates. New PDF tools: Add Page from Gallery, PDF To Text, Text To PDF, Add Link, Page size tool, Share as long image."
 }
