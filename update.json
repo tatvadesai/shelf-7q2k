@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.6.1/PRITPDF-1.6.1.apk",
-  "sha256": "964153f59d4be2351cb5c70e28d12c60e837fae2d0f51458816639ac6a99df0a",
-  "notes": "Edit pages (rotate, reorder, delete), compress to a target size, undo delete, home-screen shortcuts."
+  "versionCode": 13,
+  "versionName": "1.9.0",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.9.0/PRITPDF-1.9.0.apk",
+  "sha256": "26539380b20d1ae0b52a71586d85a0f06c3156c2ecd7a6003fa12f086d998dba",
+  "notes": "New tab layout with folders, tags and document cards. Document page screen with page menu, page order and page tools. Redesigned Split dialog. Rebuilt PDF viewer with bottom tools (Fit Type, Page size, Orientation, margin, Resize, background colour, inline compress, Save/Share sheet). New app icon. Fixes for page editing and file integrity."
 }
