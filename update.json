@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.13.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.0/PRITPDF-1.13.0.apk",
-  "sha256": "09348e34429ef5dac46554ce8543e77734c1146b80491eeb55a7cd5073e16149",
-  "notes": "Document Editor (crop, filter, rotate, doodle, highlight, erase, text, signature, watermark, copy region, undo); PDF Settings defaults; Backup & restore (local .Backup, export/import zip); grouped Settings; Tags screen; OCR camera + English/Devanagari; email addresses; Date/Time setting; Page order drag; Save to Gallery; QR generator; scan flow with crop and 7 filters."
+  "versionCode": 22,
+  "versionName": "1.13.1",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.1/PRITPDF-1.13.1.apk",
+  "sha256": "b36136494292b6a30dc5c3f19e89118409b8d78196c5895fe4087ade144b8ce1",
+  "notes": "Zoom fix: pinch zoom works while scrolling pages (two-finger gesture handled before scroll), pan clamped, double-tap 1x/2x kept. Works for PDFs opened in the app and from WhatsApp/other apps via Open with."
 }
