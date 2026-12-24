@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.13.1",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.1/PRITPDF-1.13.1.apk",
-  "sha256": "b36136494292b6a30dc5c3f19e89118409b8d78196c5895fe4087ade144b8ce1",
-  "notes": "Zoom fix: pinch zoom works while scrolling pages (two-finger gesture handled before scroll), pan clamped, double-tap 1x/2x kept. Works for PDFs opened in the app and from WhatsApp/other apps via Open with."
+  "versionCode": 23,
+  "versionName": "1.13.2",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.2/PRITPDF-1.13.2.apk",
+  "sha256": "5b5bb200e1f1add57e8c6d8749314f3c45de3a8e8584144696b9fa8d42bcaba4",
+  "notes": "Edge-case fixes: Single-page zoom and zoom reset on page/mode change; PDFs opened from WhatsApp/other apps cached safely; multiple shared PDFs accepted (opens first); rotation keeps open screen; Trash restore keeps tags/favourites/dates; backup restore merges metadata; Editor memory guard for large PDFs."
 }
