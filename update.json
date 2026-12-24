@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.12.0",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.12.0/PRITPDF-1.12.0.apk",
-  "sha256": "f13cdc4862e1684005f4bcb68d04e94672c0a3e8f42886277143be4277e66712",
-  "notes": "Own camera scan flow with crop and filters, compact phone-first Home thumbnails, plus everything from 1.11.0 (new Home design, viewer zoom, page tools, PDF tools, signature flow, progress bar)."
+  "versionCode": 21,
+  "versionName": "1.13.0",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.0/PRITPDF-1.13.0.apk",
+  "sha256": "09348e34429ef5dac46554ce8543e77734c1146b80491eeb55a7cd5073e16149",
+  "notes": "Document Editor (crop, filter, rotate, doodle, highlight, erase, text, signature, watermark, copy region, undo); PDF Settings defaults; Backup & restore (local .Backup, export/import zip); grouped Settings; Tags screen; OCR camera + English/Devanagari; email addresses; Date/Time setting; Page order drag; Save to Gallery; QR generator; scan flow with crop and 7 filters."
 }
