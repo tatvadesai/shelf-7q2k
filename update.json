@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.13.2",
-  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.2/PRITPDF-1.13.2.apk",
-  "sha256": "5b5bb200e1f1add57e8c6d8749314f3c45de3a8e8584144696b9fa8d42bcaba4",
-  "notes": "Edge-case fixes: Single-page zoom and zoom reset on page/mode change; PDFs opened from WhatsApp/other apps cached safely; multiple shared PDFs accepted (opens first); rotation keeps open screen; Trash restore keeps tags/favourites/dates; backup restore merges metadata; Editor memory guard for large PDFs."
+  "versionCode": 24,
+  "versionName": "1.13.3",
+  "url": "https://github.com/tatvadesai/shelf-7q2k/releases/download/v1.13.3/PRITPDF-1.13.3.apk",
+  "sha256": "5faf56fff6a7236f58e48d17a9df0e9c91d52aa3711f9b0cc0d0b777583809af",
+  "notes": "PDF viewer sharpness fix: pages now render at the real screen resolution and re-render sharper on zoom. Fixes blurred PDFs opened from WhatsApp and in general on tablets and phones."
 }
